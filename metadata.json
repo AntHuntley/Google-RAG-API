@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Context RAG",
+  "description": "A retrieval-augmented generation (RAG) style tool using Gemini's massive context window to analyze and chat with your PDF and text documents instantly.",
+  "requestFramePermissions": []
+}
